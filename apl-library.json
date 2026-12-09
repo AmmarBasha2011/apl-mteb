@@ -1,20 +1,20 @@
 {
-  "name": "mteb",
-  "package": "mteb",
-  "version": "1.0.0",
-  "title": "مكتبة mteb — مكتبة mteb للغة APL للغة APL",
-  "description": "مكتبة mteb للغة APL. كلمات عربية للغة APL تلف حزمة mteb.",
-  "entry": "mteb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mteb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mteb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mteb"
+ "name": "mteb",
+ "package": "mteb",
+ "version": "1.0.0",
+ "title": "مكتبة mteb للغة APL",
+ "description": "مكتبة mteb للغة APL. كلمات عربية للغة APL تلف حزمة mteb.",
+ "entry": "mteb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mteb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mteb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mteb"
 }
