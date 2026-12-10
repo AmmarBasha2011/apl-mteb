@@ -3,7 +3,7 @@
  "package": "mteb",
  "version": "1.0.0",
  "title": "مكتبة mteb للغة APL",
- "description": "مكتبة mteb للغة APL. كلمات عربية للغة APL تلف حزمة mteb.",
+ "description": "تقييم شامل لتضمينات النصوص بأسماء عربية: إحصاءات التشابه والمعالجة الصوتية.",
  "entry": "mteb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
